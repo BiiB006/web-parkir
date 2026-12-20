@@ -1,0 +1,17 @@
+{
+    "name": "web-parkir",
+    "main": "src/index.js",
+    "compatibility_date": "2026-01-01",
+    "assets":{
+        "directory": "./public",
+        "run_worker_first": ["/api/*"]
+    },
+    "d1_databases": [
+        {
+            "binding": "DB",
+            "database_name": "parkir-db",
+            "database_id": "ISI-DARI-WRANGLER-D1-CREATE",
+            "migrations-dir": "migrations"
+        }
+    ]
+}
