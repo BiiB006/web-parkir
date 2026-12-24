@@ -42,5 +42,5 @@ CREATE TABLE sesi (
     akun_id INTEGER NOT NULL,
     peran TEXT,
     lahan_id INTEGER,
-    kadaluwarsa TEXT NOT NULL
+    kedaluwarsa TEXT NOT NULL
 );
